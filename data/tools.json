@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:00:32.302Z",
+  "updatedAt": "2026-12-08T09:42:01.530Z",
   "tools": [
     {
       "id": "awesome-claude-code",
@@ -12,9 +12,8 @@
         "curated",
         "claude-code"
       ],
-      "stars": 59534,
+      "stars": 59630,
       "starHistory": [
-        57492,
         57557,
         57649,
         57730,
@@ -43,9 +42,10 @@
         59364,
         59399,
         59466,
-        59534
+        59534,
+        59630
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -59,9 +59,8 @@
         "mcp",
         "directory"
       ],
-      "stars": 98891,
+      "stars": 98934,
       "starHistory": [
-        97449,
         97500,
         97548,
         97587,
@@ -90,9 +89,10 @@
         98798,
         98825,
         98870,
-        98891
+        98891,
+        98934
       ],
-      "lastCommit": "2026-12-03",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -106,9 +106,8 @@
         "browser",
         "automation"
       ],
-      "stars": 40622,
+      "stars": 40741,
       "starHistory": [
-        39316,
         39353,
         39393,
         39469,
@@ -137,9 +136,10 @@
         40505,
         40533,
         40575,
-        40622
+        40622,
+        40741
       ],
-      "lastCommit": "2026-12-01",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -153,9 +153,8 @@
         "docs",
         "context"
       ],
-      "stars": 66009,
+      "stars": 66086,
       "starHistory": [
-        64335,
         64390,
         64444,
         64544,
@@ -184,9 +183,10 @@
         65859,
         65900,
         65950,
-        66009
+        66009,
+        66086
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -200,9 +200,8 @@
         "plugins",
         "marketplace"
       ],
-      "stars": 2015,
+      "stars": 2016,
       "starHistory": [
-        1984,
         1985,
         1988,
         1990,
@@ -231,7 +230,8 @@
         2014,
         2013,
         2013,
-        2015
+        2015,
+        2016
       ],
       "lastCommit": "2026-11-05",
       "archived": false
@@ -247,9 +247,8 @@
         "skills",
         "official"
       ],
-      "stars": 205237,
+      "stars": 205699,
       "starHistory": [
-        188886,
         189827,
         191321,
         192505,
@@ -278,7 +277,8 @@
         204245,
         204474,
         204843,
-        205237
+        205237,
+        205699
       ],
       "lastCommit": "2026-12-04",
       "archived": false
@@ -294,9 +294,8 @@
         "ai-agents",
         "binary-analysis"
       ],
-      "stars": 491658,
+      "stars": 493018,
       "starHistory": [
-        441396,
         444296,
         447626,
         450480,
@@ -325,9 +324,10 @@
         489114,
         489753,
         490668,
-        491658
+        491658,
+        493018
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -341,9 +341,8 @@
         "anthropic",
         "claude"
       ],
-      "stars": 317827,
+      "stars": 318877,
       "starHistory": [
-        299246,
         299774,
         300333,
         300876,
@@ -372,7 +371,8 @@
         316264,
         316682,
         317238,
-        317827
+        317827,
+        318877
       ],
       "lastCommit": "2026-12-07",
       "archived": false
@@ -388,9 +388,8 @@
         "ai-agents",
         "claude"
       ],
-      "stars": 206095,
+      "stars": 206893,
       "starHistory": [
-        186464,
         187012,
         187882,
         188507,
@@ -419,7 +418,8 @@
         204597,
         204977,
         205531,
-        206095
+        206095,
+        206893
       ],
       "lastCommit": "2026-11-22",
       "archived": false
@@ -435,9 +435,8 @@
         "claude-code",
         "codex"
       ],
-      "stars": 159549,
+      "stars": 159839,
       "starHistory": [
-        152621,
         152837,
         153150,
         153427,
@@ -466,9 +465,10 @@
         159129,
         159219,
         159375,
-        159549
+        159549,
+        159839
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -482,9 +482,8 @@
         "antigravity",
         "claude"
       ],
-      "stars": 160043,
+      "stars": 160892,
       "starHistory": [
-        146590,
         146988,
         147460,
         147864,
@@ -513,9 +512,10 @@
         158557,
         158853,
         159539,
-        160043
+        160043,
+        160892
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -529,9 +529,8 @@
         "antigravity",
         "ast"
       ],
-      "stars": 157915,
+      "stars": 158333,
       "starHistory": [
-        144062,
         144583,
         145137,
         145735,
@@ -560,9 +559,10 @@
         156906,
         157173,
         157485,
-        157915
+        157915,
+        158333
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -576,9 +576,8 @@
         "anthropic",
         "caveman"
       ],
-      "stars": 125296,
+      "stars": 125512,
       "starHistory": [
-        118188,
         118415,
         118717,
         118938,
@@ -607,9 +606,10 @@
         124824,
         124942,
         125113,
-        125296
+        125296,
+        125512
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -623,9 +623,8 @@
         "antigravity",
         "claude-code"
       ],
-      "stars": 123123,
+      "stars": 123433,
       "starHistory": [
-        113923,
         114195,
         114647,
         115289,
@@ -654,7 +653,8 @@
         122549,
         122708,
         122911,
-        123123
+        123123,
+        123433
       ],
       "lastCommit": "2026-12-03",
       "archived": false
@@ -670,9 +670,8 @@
         "agent-orchestration",
         "agent-skills"
       ],
-      "stars": 120040,
+      "stars": 120344,
       "starHistory": [
-        112066,
         112373,
         112693,
         112985,
@@ -701,9 +700,10 @@
         119381,
         119561,
         119783,
-        120040
+        120040,
+        120344
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -717,9 +717,8 @@
         "agent-ide",
         "ai-agents"
       ],
-      "stars": 161099,
+      "stars": 164980,
       "starHistory": [
-        118678,
         119477,
         120641,
         121637,
@@ -748,9 +747,10 @@
         155650,
         156850,
         158647,
-        161099
+        161099,
+        164980
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -764,9 +764,8 @@
         "ai-agents",
         "ai-memory"
       ],
-      "stars": 122049,
+      "stars": 122183,
       "starHistory": [
-        114556,
         114992,
         115497,
         115904,
@@ -795,9 +794,10 @@
         121708,
         121779,
         121899,
-        122049
+        122049,
+        122183
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -811,9 +811,8 @@
         "ai-agents",
         "anti-slop"
       ],
-      "stars": 126501,
+      "stars": 126967,
       "starHistory": [
-        111707,
         112118,
         112621,
         113062,
@@ -842,7 +841,8 @@
         125443,
         125680,
         126057,
-        126501
+        126501,
+        126967
       ],
       "lastCommit": "2026-12-04",
       "archived": false
@@ -858,9 +858,8 @@
         "ai-agent",
         "ai-search"
       ],
-      "stars": 117711,
+      "stars": 118507,
       "starHistory": [
-        110042,
         110359,
         110692,
         110950,
@@ -889,7 +888,8 @@
         117099,
         117245,
         117451,
-        117711
+        117711,
+        118507
       ],
       "lastCommit": "2026-12-04",
       "archived": false
@@ -905,9 +905,8 @@
         "ai-agents",
         "architecture-diagram"
       ],
-      "stars": 104694,
+      "stars": 106006,
       "starHistory": [
-        94513,
         94795,
         95148,
         95421,
@@ -936,9 +935,10 @@
         103216,
         103425,
         103905,
-        104694
+        104694,
+        106006
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -952,9 +952,8 @@
         "business-knowledge",
         "claude-code"
       ],
-      "stars": 95689,
+      "stars": 95857,
       "starHistory": [
-        91289,
         91600,
         91785,
         91928,
@@ -983,9 +982,10 @@
         95434,
         95494,
         95573,
-        95689
+        95689,
+        95857
       ],
-      "lastCommit": "2026-11-25",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -999,9 +999,8 @@
         "ai-coding",
         "anthropic"
       ],
-      "stars": 88985,
+      "stars": 89104,
       "starHistory": [
-        85851,
         85953,
         86038,
         86138,
@@ -1030,9 +1029,10 @@
         88761,
         88832,
         88912,
-        88985
+        88985,
+        89104
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -1046,9 +1046,8 @@
         "ai-agents",
         "ai-gateway"
       ],
-      "stars": 92671,
+      "stars": 92889,
       "starHistory": [
-        85486,
         85757,
         86044,
         86345,
@@ -1077,9 +1076,10 @@
         92168,
         92288,
         92455,
-        92671
+        92671,
+        92889
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1093,9 +1093,8 @@
         "agent-development",
         "ai-agent"
       ],
-      "stars": 81379,
+      "stars": 81428,
       "starHistory": [
-        80025,
         80082,
         80171,
         80232,
@@ -1124,7 +1123,8 @@
         81313,
         81330,
         81349,
-        81379
+        81379,
+        81428
       ],
       "lastCommit": "2026-11-15",
       "archived": false
@@ -1140,9 +1140,8 @@
         "ai-agents",
         "antigravity"
       ],
-      "stars": 81150,
+      "stars": 81232,
       "starHistory": [
-        79005,
         79081,
         79161,
         79234,
@@ -1171,7 +1170,8 @@
         80983,
         81019,
         81078,
-        81150
+        81150,
+        81232
       ],
       "lastCommit": "2026-09-18",
       "archived": false
@@ -1187,9 +1187,8 @@
         "agentic-framework",
         "agentic-workflow"
       ],
-      "stars": 83019,
+      "stars": 83160,
       "starHistory": [
-        81193,
         81289,
         81378,
         81448,
@@ -1218,9 +1217,10 @@
         82846,
         82877,
         82912,
-        83019
+        83019,
+        83160
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1234,9 +1234,8 @@
         "chrome",
         "chrome-devtools"
       ],
-      "stars": 61450,
+      "stars": 61946,
       "starHistory": [
-        54937,
         54988,
         55038,
         55085,
@@ -1265,9 +1264,10 @@
         60459,
         60688,
         61065,
-        61450
+        61450,
+        61946
       ],
-      "lastCommit": "2026-12-03",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -1281,9 +1281,8 @@
         "ast",
         "claude-code"
       ],
-      "stars": 49716,
+      "stars": 49793,
       "starHistory": [
-        48307,
         48367,
         48430,
         48460,
@@ -1312,9 +1311,10 @@
         49594,
         49610,
         49670,
-        49716
+        49716,
+        49793
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1328,9 +1328,8 @@
         "architecture-diagram",
         "claude-code"
       ],
-      "stars": 37400,
+      "stars": 37442,
       "starHistory": [
-        36779,
         36804,
         36842,
         36873,
@@ -1359,9 +1358,10 @@
         37359,
         37363,
         37371,
-        37400
+        37400,
+        37442
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1375,9 +1375,8 @@
         "mcp",
         "mcp-server"
       ],
-      "stars": 35032,
+      "stars": 35071,
       "starHistory": [
-        34315,
         34334,
         34357,
         34376,
@@ -1406,9 +1405,10 @@
         34960,
         34985,
         35006,
-        35032
+        35032,
+        35071
       ],
-      "lastCommit": "2026-12-04",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -1422,9 +1422,8 @@
         "claude",
         "claude-code"
       ],
-      "stars": 34951,
+      "stars": 35091,
       "starHistory": [
-        33653,
         33721,
         33766,
         33830,
@@ -1453,9 +1452,10 @@
         34781,
         34827,
         34873,
-        34951
+        34951,
+        35091
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1469,9 +1469,8 @@
         "ai",
         "ai-coding"
       ],
-      "stars": 32018,
+      "stars": 32051,
       "starHistory": [
-        31192,
         31217,
         31250,
         31278,
@@ -1500,7 +1499,8 @@
         31958,
         31971,
         31994,
-        32018
+        32018,
+        32051
       ],
       "lastCommit": "2026-12-04",
       "archived": false
@@ -1516,9 +1516,8 @@
         "ai-agent-tools",
         "ai-agents"
       ],
-      "stars": 25926,
+      "stars": 25951,
       "starHistory": [
-        25422,
         25441,
         25455,
         25471,
@@ -1547,9 +1546,10 @@
         25870,
         25876,
         25911,
-        25926
+        25926,
+        25951
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1563,9 +1563,8 @@
         "mcp-client",
         "mcp-server"
       ],
-      "stars": 25083,
+      "stars": 25091,
       "starHistory": [
-        24798,
         24804,
         24816,
         24825,
@@ -1594,7 +1593,8 @@
         25056,
         25062,
         25072,
-        25083
+        25083,
+        25091
       ],
       "lastCommit": "2026-12-01",
       "archived": false
@@ -1610,9 +1610,8 @@
         "mcp-server",
         "n8n"
       ],
-      "stars": 23354,
+      "stars": 23357,
       "starHistory": [
-        23229,
         23229,
         23235,
         23240,
@@ -1641,9 +1640,10 @@
         23343,
         23344,
         23353,
-        23354
+        23354,
+        23357
       ],
-      "lastCommit": "2026-12-03",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -1657,9 +1657,8 @@
         "ai-design",
         "byok"
       ],
-      "stars": 111346,
+      "stars": 111495,
       "starHistory": [
-        106509,
         106688,
         106885,
         107058,
@@ -1688,9 +1687,10 @@
         110996,
         111084,
         111197,
-        111346
+        111346,
+        111495
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1704,9 +1704,8 @@
         "ai-agent",
         "ai-job-search"
       ],
-      "stars": 86942,
+      "stars": 87286,
       "starHistory": [
-        80968,
         81235,
         81530,
         81782,
@@ -1735,9 +1734,10 @@
         86449,
         86524,
         86639,
-        86942
+        86942,
+        87286
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1751,9 +1751,8 @@
         "claude-code",
         "codex"
       ],
-      "stars": 80022,
+      "stars": 80581,
       "starHistory": [
-        65701,
         65925,
         66138,
         66369,
@@ -1782,9 +1781,10 @@
         78976,
         79263,
         79632,
-        80022
+        80022,
+        80581
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -1798,9 +1798,8 @@
         "ai-humanizer",
         "ai-writing"
       ],
-      "stars": 77780,
+      "stars": 78194,
       "starHistory": [
-        66034,
         66642,
         67210,
         67634,
@@ -1829,7 +1828,8 @@
         76910,
         77141,
         77428,
-        77780
+        77780,
+        78194
       ],
       "lastCommit": "2026-11-19",
       "archived": false
@@ -1845,9 +1845,8 @@
         "ai-agents",
         "ai-seo"
       ],
-      "stars": 64831,
+      "stars": 65099,
       "starHistory": [
-        59094,
         59261,
         59458,
         59610,
@@ -1876,7 +1875,8 @@
         64278,
         64404,
         64605,
-        64831
+        64831,
+        65099
       ],
       "lastCommit": "2026-12-06",
       "archived": false
@@ -1892,9 +1892,8 @@
         "ai-scientist",
         "bioinformatics"
       ],
-      "stars": 59779,
+      "stars": 59930,
       "starHistory": [
-        56413,
         56515,
         56629,
         56746,
@@ -1923,9 +1922,10 @@
         59536,
         59590,
         59683,
-        59779
+        59779,
+        59930
       ],
-      "lastCommit": "2026-11-30",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -1939,9 +1939,8 @@
         "awesome",
         "awesome-list"
       ],
-      "stars": 54148,
+      "stars": 54159,
       "starHistory": [
-        53611,
         53636,
         53664,
         53684,
@@ -1970,7 +1969,8 @@
         54101,
         54111,
         54124,
-        54148
+        54148,
+        54159
       ],
       "lastCommit": "2026-11-29",
       "archived": false
@@ -1986,9 +1986,8 @@
         "agentic-skills",
         "ai-agent-skills"
       ],
-      "stars": 50952,
+      "stars": 51077,
       "starHistory": [
-        49332,
         49381,
         49436,
         49506,
@@ -2017,9 +2016,10 @@
         50821,
         50841,
         50897,
-        50952
+        50952,
+        51077
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-07",
       "archived": false
     },
     {
@@ -2033,9 +2033,8 @@
         "agent-skills",
         "code-review"
       ],
-      "stars": 58509,
+      "stars": 58798,
       "starHistory": [
-        49627,
         49666,
         49740,
         49808,
@@ -2064,7 +2063,8 @@
         58181,
         58282,
         58392,
-        58509
+        58509,
+        58798
       ],
       "lastCommit": "2026-12-04",
       "archived": false
@@ -2080,9 +2080,8 @@
         "agents",
         "ai"
       ],
-      "stars": 4662,
+      "stars": 4669,
       "starHistory": [
-        4512,
         4515,
         4523,
         4524,
@@ -2111,7 +2110,8 @@
         4643,
         4644,
         4653,
-        4662
+        4662,
+        4669
       ],
       "lastCommit": "2026-12-05",
       "archived": false
@@ -2127,9 +2127,8 @@
         "ai-coding",
         "aider"
       ],
-      "stars": 2227,
+      "stars": 2229,
       "starHistory": [
-        2182,
         2189,
         2193,
         2194,
@@ -2158,7 +2157,8 @@
         2224,
         2224,
         2226,
-        2227
+        2227,
+        2229
       ],
       "lastCommit": "2026-12-06",
       "archived": false
@@ -2176,7 +2176,6 @@
       ],
       "stars": 1668,
       "starHistory": [
-        1649,
         1650,
         1651,
         1651,
@@ -2205,6 +2204,7 @@
         1664,
         1664,
         1665,
+        1668,
         1668
       ],
       "lastCommit": "2026-11-11",
@@ -2221,9 +2221,8 @@
         "agent-organization",
         "ai-agent"
       ],
-      "stars": 1015,
+      "stars": 1014,
       "starHistory": [
-        1005,
         1005,
         1005,
         1005,
@@ -2252,7 +2251,8 @@
         1015,
         1015,
         1015,
-        1015
+        1015,
+        1014
       ],
       "lastCommit": "2026-10-26",
       "archived": false
@@ -2268,9 +2268,8 @@
         "agent-infrastructure",
         "agent-os"
       ],
-      "stars": 1177,
+      "stars": 1186,
       "starHistory": [
-        1027,
         1030,
         1036,
         1039,
@@ -2299,9 +2298,10 @@
         1161,
         1166,
         1171,
-        1177
+        1177,
+        1186
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -2315,9 +2315,8 @@
         "claude",
         "claude-agent-sdk"
       ],
-      "stars": 849,
+      "stars": 850,
       "starHistory": [
-        838,
         838,
         839,
         840,
@@ -2346,7 +2345,8 @@
         849,
         849,
         849,
-        849
+        849,
+        850
       ],
       "lastCommit": "2026-11-11",
       "archived": false
@@ -2362,9 +2362,8 @@
         "agent-evaluation",
         "agent-observability"
       ],
-      "stars": 1969,
+      "stars": 2006,
       "starHistory": [
-        795,
         795,
         795,
         795,
@@ -2393,7 +2392,8 @@
         1779,
         1847,
         1917,
-        1969
+        1969,
+        2006
       ],
       "lastCommit": "2026-12-02",
       "archived": false
@@ -2411,7 +2411,6 @@
       ],
       "stars": 634,
       "starHistory": [
-        629,
         628,
         628,
         628,
@@ -2440,6 +2439,7 @@
         633,
         633,
         633,
+        634,
         634
       ],
       "lastCommit": "2026-11-13",
@@ -2456,9 +2456,8 @@
         "ai-prompts",
         "ai-video-generation"
       ],
-      "stars": 842,
+      "stars": 852,
       "starHistory": [
-        634,
         638,
         645,
         648,
@@ -2487,7 +2486,8 @@
         826,
         829,
         829,
-        842
+        842,
+        852
       ],
       "lastCommit": "2026-12-06",
       "archived": false
@@ -2503,9 +2503,8 @@
         "ai-agents",
         "ai-team"
       ],
-      "stars": 418,
+      "stars": 419,
       "starHistory": [
-        413,
         413,
         415,
         415,
@@ -2534,7 +2533,8 @@
         417,
         417,
         418,
-        418
+        418,
+        419
       ],
       "lastCommit": "2026-11-27",
       "archived": false
@@ -2550,9 +2550,8 @@
         "ai",
         "anti-slop"
       ],
-      "stars": 123148,
+      "stars": 123797,
       "starHistory": [
-        105647,
         106321,
         107030,
         107706,
@@ -2581,9 +2580,10 @@
         121841,
         122148,
         122621,
-        123148
+        123148,
+        123797
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -2597,9 +2597,8 @@
         "ai-agents",
         "animation"
       ],
-      "stars": 96778,
+      "stars": 97294,
       "starHistory": [
-        80635,
         81192,
         81820,
         82386,
@@ -2628,9 +2627,10 @@
         95671,
         95945,
         96320,
-        96778
+        96778,
+        97294
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -2644,7 +2644,7 @@
         "claude-code",
         "esp32"
       ],
-      "stars": 106352,
+      "stars": 106463,
       "starHistory": [
         103106,
         103623,
@@ -2674,9 +2674,10 @@
         106050,
         106139,
         106245,
-        106352
+        106352,
+        106463
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -2690,7 +2691,7 @@
         "animation",
         "claude-code"
       ],
-      "stars": 63327,
+      "stars": 63657,
       "starHistory": [
         56192,
         56470,
@@ -2717,7 +2718,8 @@
         62639,
         62808,
         63061,
-        63327
+        63327,
+        63657
       ],
       "lastCommit": "2026-12-02",
       "archived": false
@@ -2733,7 +2735,7 @@
         "artificial-intelligence",
         "automation"
       ],
-      "stars": 81568,
+      "stars": 82138,
       "starHistory": [
         72903,
         73692,
@@ -2749,9 +2751,10 @@
         80521,
         80769,
         81139,
-        81568
+        81568,
+        82138
       ],
-      "lastCommit": "2026-12-06",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -2765,7 +2768,7 @@
         "ai-agents",
         "claude-code"
       ],
-      "stars": 142742,
+      "stars": 142871,
       "starHistory": [
         143167,
         143268,
@@ -2773,9 +2776,10 @@
         142475,
         142538,
         142629,
-        142742
+        142742,
+        142871
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
       "archived": false
     },
     {
@@ -2789,11 +2793,30 @@
         "ai-agents",
         "bm25"
       ],
-      "stars": 25162,
+      "stars": 25735,
       "starHistory": [
-        25162
+        25162,
+        25735
       ],
-      "lastCommit": "2026-12-07",
+      "lastCommit": "2026-12-08",
+      "archived": false
+    },
+    {
+      "id": "pingdotgg-t3code",
+      "name": "t3code",
+      "repo": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "category": "claude-code",
+      "tags": [
+        "agent-orchestration",
+        "agents",
+        "ai"
+      ],
+      "stars": 92893,
+      "starHistory": [
+        92893
+      ],
+      "lastCommit": "2026-12-08",
       "archived": false
     }
   ]
